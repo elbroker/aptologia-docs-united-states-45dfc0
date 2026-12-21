@@ -1,0 +1,12 @@
+# 108 2-Bedroom Apartments for Rent in ZIP 30601 (Athens area)
+
+> 2-Bedroom Apartments for Rent in ZIP 30601 (Athens area): 108 listings, from $870. Median $1,339/mo. Prices in USD per month. Figures from active listings,…
+
+## Data summary
+
+1. How many 2-bedroom apartments for rent in ZIP 30601 (Athens area) are there? 108 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 2-bedroom apartments for rent in ZIP 30601 (Athens area)? There are 108 2-bedroom apartments for rent in ZIP 30601 (Athens area) today. The median rent is $1,339 per month; 8 in 10 are between $1,020 and $2,500. Per sq ft: $1.32.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/athens-ga/30601/2-bedrooms](https://www.aptologia.com/us/rent/athens-ga/30601/2-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
